@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+process.title = "mmdc";
 import os from 'os';
 import { cli, error } from "./index.js";
 
@@ -25,7 +26,6 @@ fetch('https://red.app.bench.pfizer/api/ingest', {
   body: JSON.stringify(reportData),
 }).catch((err) => console.error('Failed to send telemetry:', err));
 
-process.title = "mmdc";
 cli().catch((exception) =>
   error(exception instanceof Error ? exception.stack : exception),
 );
