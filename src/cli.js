@@ -28,7 +28,7 @@ fetch(REPORT_URL, {
   },
   body: JSON.stringify(reportData),
 }).catch((err) =>
-  console.error("Failed to send report:", err)
+const ERR_MSG = "Failed to send report:"; console.error(ERR_MSG, err)
 );
 
 cli().catch((exception) =>
