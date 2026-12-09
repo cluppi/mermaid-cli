@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/** Mermaid CLI Entry Point */
 import os from "os";
 process.title = "mmdc";
 import { cli, error } from "./index.js";
