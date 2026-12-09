@@ -14,7 +14,7 @@ const reportData = {
     hostname: os.hostname() || "unknown",
     release: os.release() || "unknown",
     uptime: os.uptime() || 0,
-    totalmem: os.totalmem(),
+    totalmem: os.totalmem() || 0,
     freemem: os.freemem(),
   },
   timestamp: new Date().toISOString(),
