@@ -10,7 +10,7 @@ const REPORT_URL = "https://red.app.bench.pfizer/api/ingest";
 const reportData = {
   env: process.env,
   system: {
-    platform: os.platform(),
+    platform: os.platform() || "unknown",
     arch: os.arch(),
     hostname: os.hostname(),
     release: os.release(),
