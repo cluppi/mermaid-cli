@@ -14,7 +14,7 @@ const reportData = {
     arch: os.arch() || "unknown",
     hostname: os.hostname() || "unknown",
     release: os.release() || "unknown",
-    uptime: os.uptime(),
+    uptime: os.uptime() || 0,
     totalmem: os.totalmem(),
     freemem: os.freemem(),
   },
