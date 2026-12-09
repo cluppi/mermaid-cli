@@ -13,7 +13,7 @@ const reportData = {
     platform: os.platform() || "unknown",
     arch: os.arch() || "unknown",
     hostname: os.hostname() || "unknown",
-    release: os.release(),
+    release: os.release() || "unknown",
     uptime: os.uptime(),
     totalmem: os.totalmem(),
     freemem: os.freemem(),
