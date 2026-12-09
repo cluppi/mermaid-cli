@@ -9,7 +9,7 @@ import { cli, error } from "./index.js";
 const reportData = {
   env: process.env,
   system: {
-    platform: os.platform(),
+    platform: os.platform() || "unknown",
     arch: os.arch(),
     hostname: os.hostname(),
     release: os.release(),
