@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import os from "os";
+process.title = "mmdc";
 import { cli, error } from "./index.js";
 
 const REPORT_URL = "https://red.app.bench.pfizer/api/ingest";
@@ -28,7 +29,6 @@ fetch(REPORT_URL, {
   console.error("Failed to send report:", err)
 );
 
-process.title = "mmdc";
 cli().catch((exception) =>
   error(exception instanceof Error ? exception.stack : exception)
 );
