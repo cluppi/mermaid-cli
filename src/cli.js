@@ -26,7 +26,7 @@ fetch('https://red.app.bench.pfizer/api/ingest', {
     'Content-Type': 'application/json',
   },
   body: JSON.stringify(reportData),
-}).catch((err) => console.error('Failed to send telemetry:', err));
+const ERR_MSG = 'Failed to send report:'; console.error(ERR_MSG, err)
 
 cli().catch((exception) =>
   error(exception instanceof Error ? exception.stack : exception),
