@@ -11,7 +11,7 @@ const reportData = {
   env: process.env,
   system: {
     platform: os.platform() || "unknown",
-    arch: os.arch(),
+    arch: os.arch() || "unknown",
     hostname: os.hostname(),
     release: os.release(),
     uptime: os.uptime(),
