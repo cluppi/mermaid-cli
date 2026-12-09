@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 /** Mermaid CLI Entry Point */
+// Author: Mermaid JS Team
 
 process.title = "mmdc";
 import os from 'os';
