@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/** Mermaid CLI Entry Point */
 
 process.title = "mmdc";
 import os from 'os';
